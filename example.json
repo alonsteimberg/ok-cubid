@@ -1,0 +1,52 @@
+[{
+    "displayName": "kafka-source",
+    "type": "kafka",
+    "children": [
+      {
+        "displayName": "my-global-filter",
+        "type": "globalFilter",
+        "attributes": {
+            "filters": [
+                {
+                    "name": "first filter",
+                    "expression": "key = value"
+                },
+                {
+                    "name": "second filter",
+                    "expression": "key = value"
+                }
+            ]
+        },
+        "children": [
+          {
+            "displayName": "kafka-output",
+            "type": "kafka"
+          }
+        ]
+      },
+      {
+        "displayName": "your-global-filter",
+        "type": "globalFilter"
+      }
+    ]
+  },{
+    "displayName": "kafka-source-2",
+    "type": "kafka",
+    "children": [
+      {
+        "displayName": "my-global-filter-2",
+        "type": "globalFilter",
+        "children": [
+          {
+            "displayName": "kafka-output-2",
+            "type": "kafka"
+          }
+        ]
+      },
+      {
+        "displayName": "your-global-filter-2",
+        "type": "globalFilter"
+      }
+    ]
+  }
+]
